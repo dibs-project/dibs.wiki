@@ -1,0 +1,22 @@
+A common challenge for software projects is to find meaningful, compact and consistent names for
+unit test case methods, which help developers to quickly get an idea what a test is about.
+
+A set of test methods check some feature under different conditions, namely different input and
+application state.
+
+A useful form for a description of a value/state is outlined in
+[A Naming Convention for Error Codes](A-Naming-Convention-for-Error-Codes). With that, a compact name for a test method can be given
+as
+
+    test_<feature>_<subject>_<description>
+
+and can be read as the sentence:
+
+    "Test <feature> with <subject> which (is/are/has/have) <description>!"
+
+For example, let's assume we have some `Cat` that can `meow(volume)`. Some useful test methods for
+`meow()` could then be:
+
+    test_meow ("Test meow!")
+    test_meow_volume_negative ("Test meow with volume which is negative!")
+    test_meow_cat_hungry ("Test meow with cat which is hungry!")
