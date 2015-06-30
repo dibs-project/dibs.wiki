@@ -22,3 +22,5 @@ For example, let's assume we have some `Cat` that can `meow(volume)`. Some usefu
     test_meow_cat_hungry ("Test meow with cat which is hungry!")
 
 In most cases, `feature` should correspond to the name of the method that is tested.
+
+Note that use of underscores here is arbitrary. The concept should applied to the language / code convention of choice. For example a camel case style test case could be `testMeowVolumeNegative`.
