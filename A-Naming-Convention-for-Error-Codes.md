@@ -19,7 +19,7 @@ possible error codes could be:
     cat_hungry ("The cat is hungry.")
     cat_already_meowed ("The cat already meowed.")
 
-In most cases, `subject` should correspond to the name of an argument (for input) or to the name of the object that is operrated on (for state).
+In most cases, `subject` should correspond to the name of an argument (for input) or to the name of the object that is operated on (for state).
 
 It may seem more intuitive to use the reverse form (e.g. `negative_volume`), but this isn't good to
 read in all cases (consider for example `already_meowed_cat`). This convention is compatible with
